@@ -1,0 +1,16 @@
+[package]
+name = "book_tree"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+fontdb = "0.23"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rfd = "0.15"
+image = "0.25"
+
+# 针对 Windows 打包生成 .exe 图标的依赖（仅在构建时生效）
+[build-dependencies]
+winres = "0.1"
