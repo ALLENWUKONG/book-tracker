@@ -62,39 +62,39 @@ BookTree is a lightweight desktop application designed to help users organize th
 | 💾 本地存储 | 使用 JSON 文件保存书籍及配置 |
 | 📦 便携运行 | 下载解压即可运行，无需安装 Rust |
 
+
 ## 软件界面 | Screenshots
 
-<!--
-将软件截图保存至项目根目录的 screenshots 文件夹。
+### 🏠 软件主界面 | Main Interface
 
-建议文件名称：
-screenshots/main.png
-screenshots/bookshelf.png
-screenshots/list.png
-screenshots/appearance.png
+<div align="center">
+  <img src="screenshots/main.png" width="90%" alt="BookTree 软件主界面">
+  <p><em>简洁直观的书籍录入与个人书架管理界面</em></p>
+</div>
 
-截图准备完成后，取消下方对应图片代码的注释。
--->
+### 📚 可视化书架 | Visual Bookshelf
 
-<!--
-### 软件主界面 | Main Interface
+<div align="center">
+  <img src="screenshots/bookshelf.png" width="90%" alt="BookTree 可视化书架">
+  <p><em>以可视化书架的形式展示个人藏书与阅读记录</em></p>
+</div>
 
-![Main Interface](screenshots/main.png)
+### 📋 书籍列表 | Book List
 
-### 可视化书架 | Visual Bookshelf
+<div align="center">
+  <img src="screenshots/list.png" width="90%" alt="BookTree 书籍列表">
+  <p><em>集中查看和管理书名、作者、阅读日期及书籍分类</em></p>
+</div>
 
-![Visual Bookshelf](screenshots/bookshelf.png)
+### 🎨 个性化外观 | Appearance
 
-### 书籍列表 | Book List
+<div align="center">
+  <img src="screenshots/appearance.png" width="90%" alt="BookTree 个性化外观">
+  <p><em>自定义头像、背景与界面外观，打造专属数字书房</em></p>
+</div>
 
-![Book List](screenshots/list.png)
+---
 
-### 个性化外观 | Appearance
-
-![Appearance](screenshots/appearance.png)
--->
-
-软件界面截图将在后续完善。
 
 ## 软件下载 | Download
 
