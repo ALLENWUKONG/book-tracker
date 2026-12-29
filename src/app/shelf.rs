@@ -227,7 +227,7 @@ impl BookTrackerApp {
             .fill(panel_fill)
             .corner_radius(CARD_RADIUS)
             .inner_margin(CARD_PADDING)
-            .stroke(egui::Stroke::new(1.0, egui::Color32::from_white_alpha(45)))
+            .stroke(egui::Stroke::new(1.0_f32, egui::Color32::from_white_alpha(45)))
             .show(ui, |ui| {
                 ui.set_width(ui.available_width());
 
@@ -438,7 +438,7 @@ impl BookTrackerApp {
         // 横板高光
         painter.line_segment(
             [egui::pos2(left + 2.0, y), egui::pos2(right - 2.0, y)],
-            egui::Stroke::new(1.0, egui::Color32::from_rgb(218, 190, 150)),
+            egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(218, 190, 150)),
         );
 
         // 木纹装饰
@@ -450,7 +450,7 @@ impl BookTrackerApp {
                     egui::pos2(left + 4.0, grain_y),
                     egui::pos2(right - 4.0, grain_y),
                 ],
-                egui::Stroke::new(0.6, egui::Color32::from_white_alpha(22)),
+                egui::Stroke::new(0.6_f32, egui::Color32::from_white_alpha(22)),
             );
         }
     }
@@ -529,7 +529,7 @@ impl BookTrackerApp {
             rect,
             radius,
             egui::Stroke::new(
-                if hovered { 1.8 } else { 0.7 },
+                if hovered { 1.8 } else { 0.7_f32 },
                 if hovered {
                     gold
                 } else {

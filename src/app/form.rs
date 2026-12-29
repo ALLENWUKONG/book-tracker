@@ -45,7 +45,7 @@ impl BookTrackerApp {
             .fill(panel_color)
             .corner_radius(12)
             .inner_margin(12)
-            .stroke(egui::Stroke::new(1.0, egui::Color32::from_white_alpha(35)))
+            .stroke(egui::Stroke::new(1.0_f32, egui::Color32::from_white_alpha(35)))
             .show(ui, |ui| {
                 ui.set_width(ui.available_width());
 
@@ -205,7 +205,7 @@ impl BookTrackerApp {
             (HOVER_ALPHA, egui::Color32::from_white_alpha(150), 1.0)
         } else {
             // 默认状态
-            (INPUT_ALPHA, egui::Color32::from_white_alpha(85), 1.0)
+            (INPUT_ALPHA, egui::Color32::from_white_alpha(85), 1.0_f32)
         };
 
         // 使用用户自定义的输入框颜色
